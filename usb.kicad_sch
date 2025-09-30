@@ -641,130 +641,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_USB:CH340G"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1138,312 +1014,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Isolator:PC817"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -5.08 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "PC817"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-				(at -5.08 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PC817_0_1"
-				(rectangle
-					(start -5.08 3.81)
-					(end 5.08 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -3.175 0.635) (xy -1.905 0.635) (xy -2.54 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 0.508) (xy 0.762 0.508) (xy 0.381 0.381) (xy 0.381 0.635) (xy 0.762 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -0.508) (xy 0.762 -0.508) (xy 0.381 -0.635) (xy 0.381 -0.381) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.905) (xy 2.54 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 4.445 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 -2.54) (xy 2.54 -0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PC817_1_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -1670,40 +1240,10 @@
 		(uuid "8792abdc-cce1-4b2c-8222-3edbe02c35bf")
 	)
 	(junction
-		(at 143.256 156.972)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1005822d-4ff7-4278-a7ad-179840c121a4")
-	)
-	(junction
-		(at 80.264 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "108a628f-035c-4d3f-868d-6741c72479c3")
-	)
-	(junction
-		(at 143.256 124.968)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3476790c-f697-47cb-bf09-b6e6023e7f6d")
-	)
-	(junction
-		(at 123.952 142.494)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "354236a9-9ded-47ee-b01a-f96c1cdcd28d")
-	)
-	(junction
 		(at 103.124 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c935b1b-ca9a-4d39-b5b6-ffc743d5ca1d")
-	)
-	(junction
-		(at 72.136 162.306)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42840b52-da57-4431-b6bf-6a6898919d35")
 	)
 	(junction
 		(at 136.398 60.96)
@@ -1712,58 +1252,16 @@
 		(uuid "56b2b3ca-311a-414f-9c81-25366d8c0932")
 	)
 	(junction
-		(at 124.46 172.212)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89280297-660a-4a6b-b7eb-dc13bf2084c9")
-	)
-	(junction
-		(at 148.082 177.292)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8b3caae1-7adb-49e7-9d5f-98699968e7e2")
-	)
-	(junction
-		(at 80.264 154.178)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "987d2cec-d9cb-41b0-8379-bc956a4449d6")
-	)
-	(junction
-		(at 101.6 156.972)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2ad9440-7111-4543-8b18-105c2d93e981")
-	)
-	(junction
-		(at 80.264 142.494)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a973b41b-a2f2-478f-aa0d-5dae25e22750")
-	)
-	(junction
 		(at 105.41 86.868)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b32cce91-63f8-4c4c-a758-ac51db7f7055")
 	)
 	(junction
-		(at 143.256 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c19e3b14-8c3d-4b6a-bd6c-0ffd34bbe8ce")
-	)
-	(junction
 		(at 95.25 90.678)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c39a83b4-8070-43f0-bcdb-d114b0c898bd")
-	)
-	(junction
-		(at 100.584 124.714)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca3c80ab-9c0d-45e4-9bc9-e3f397f06642")
 	)
 	(junction
 		(at 91.694 60.706)
@@ -1786,6 +1284,10 @@
 	(no_connect
 		(at 92.71 86.868)
 		(uuid "ad081c89-f84d-49de-9ff6-a8149fd9d955")
+	)
+	(no_connect
+		(at 138.938 64.008)
+		(uuid "f61f49ae-cf72-4878-b0b5-12ec7b84963b")
 	)
 	(no_connect
 		(at 128.778 71.628)
@@ -1813,16 +1315,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 156.972) (xy 67.31 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0490ec9a-922f-412d-bea9-c2482efe6a4b")
-	)
-	(wire
-		(pts
 			(xy 81.534 60.706) (xy 91.694 60.706)
 		)
 		(stroke
@@ -1843,46 +1335,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.136 130.048) (xy 105.156 130.048)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c7557c6-47c4-4d20-aa98-8d6d533c3bf6")
-	)
-	(wire
-		(pts
-			(xy 63.754 114.808) (xy 63.754 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cf21825-dfa4-42ea-9cb1-87a78f7b3ab9")
-	)
-	(wire
-		(pts
-			(xy 72.136 162.306) (xy 72.136 184.912)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dce970a-4929-4baf-8992-2884f733ecc8")
-	)
-	(wire
-		(pts
-			(xy 165.354 71.628) (xy 165.354 114.808)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11cb0a6b-73b0-4e78-9dfb-0286d9c783ad")
-	)
-	(wire
-		(pts
 			(xy 138.938 94.488) (xy 138.938 98.298)
 		)
 		(stroke
@@ -1890,126 +1342,6 @@
 			(type default)
 		)
 		(uuid "136fabcf-588b-45d2-b9bf-a6f6f0e24bf1")
-	)
-	(wire
-		(pts
-			(xy 143.256 138.43) (xy 143.256 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16a2ee78-de89-467c-a7db-d779cfdc450e")
-	)
-	(wire
-		(pts
-			(xy 80.264 172.212) (xy 87.376 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19f13866-4135-4077-932b-21a1150a1091")
-	)
-	(wire
-		(pts
-			(xy 80.264 142.494) (xy 86.868 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1efbed70-891f-4e8f-a6dc-4073f2fcf266")
-	)
-	(wire
-		(pts
-			(xy 156.464 86.868) (xy 156.464 107.696)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21fea561-2c90-4ac1-95f3-4ad055cdaf97")
-	)
-	(wire
-		(pts
-			(xy 120.904 156.972) (xy 128.524 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24a28f92-7e30-4fe3-94e2-8e6f41d28027")
-	)
-	(wire
-		(pts
-			(xy 123.952 138.684) (xy 127.762 138.684)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "257b6d6d-e61d-4d06-a0ba-59aac59d5565")
-	)
-	(wire
-		(pts
-			(xy 66.548 147.574) (xy 105.41 147.574)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25ff9c3a-b0f5-4193-8c63-f163ea79241b")
-	)
-	(wire
-		(pts
-			(xy 105.664 156.972) (xy 101.6 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26bf9a7f-eb36-4ad3-96f7-22671687ea51")
-	)
-	(wire
-		(pts
-			(xy 143.256 116.84) (xy 143.256 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a2d58c7-6b5b-42ff-ace3-cf4573d04722")
-	)
-	(wire
-		(pts
-			(xy 123.952 142.494) (xy 155.702 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e3b12b7-c650-4034-8b9c-50ed0d926ba7")
-	)
-	(wire
-		(pts
-			(xy 61.722 177.292) (xy 105.918 177.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "303a6c76-7a23-48f0-a7b3-c259bdc656a5")
-	)
-	(wire
-		(pts
-			(xy 143.256 124.968) (xy 143.256 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31a4dd2b-6b5a-4071-a5d4-2f6087202b42")
 	)
 	(wire
 		(pts
@@ -2023,16 +1355,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.904 162.052) (xy 157.48 162.052)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f35c0d5-2158-45af-92f7-9170538d4e74")
-	)
-	(wire
-		(pts
 			(xy 103.124 60.96) (xy 102.87 60.706)
 		)
 		(stroke
@@ -2040,26 +1362,6 @@
 			(type default)
 		)
 		(uuid "4638b3e2-3ef2-42d8-9621-884c7cc83f5f")
-	)
-	(wire
-		(pts
-			(xy 149.098 76.708) (xy 160.782 76.708)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c727f89-1ab4-4986-8c8a-6aefd4690f2e")
-	)
-	(wire
-		(pts
-			(xy 70.358 124.968) (xy 100.584 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51896bb6-5664-4762-8b30-70523ab31435")
 	)
 	(wire
 		(pts
@@ -2073,16 +1375,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.754 156.972) (xy 66.802 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55252b74-ceb8-496d-a6d2-65c119ac5ddd")
-	)
-	(wire
-		(pts
 			(xy 81.534 90.678) (xy 95.25 90.678)
 		)
 		(stroke
@@ -2090,76 +1382,6 @@
 			(type default)
 		)
 		(uuid "58e9fb78-89c3-4379-a9e8-f1890115960c")
-	)
-	(wire
-		(pts
-			(xy 80.264 120.65) (xy 80.264 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5910eb0d-b2b8-4e43-b7d9-85a55470cf1f")
-	)
-	(wire
-		(pts
-			(xy 66.548 112.776) (xy 66.548 147.574)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a3952c1-ca72-49bb-9af7-746ae1739db2")
-	)
-	(wire
-		(pts
-			(xy 120.65 142.494) (xy 123.952 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ad27f55-ab07-4aba-a848-4aac040b2fce")
-	)
-	(wire
-		(pts
-			(xy 135.128 124.968) (xy 143.256 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9cb279-d4d7-4352-a0dc-a57af1788662")
-	)
-	(wire
-		(pts
-			(xy 120.396 124.968) (xy 127.508 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c98b849-f154-4a28-82e3-311f2cdd1a88")
-	)
-	(wire
-		(pts
-			(xy 66.802 156.972) (xy 67.056 156.718)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cb06ba2-4296-4414-b79e-5de7ad828f20")
-	)
-	(wire
-		(pts
-			(xy 100.584 124.714) (xy 100.584 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "621b03a2-7fbd-4439-977c-0cb4009032bc")
 	)
 	(wire
 		(pts
@@ -2193,116 +1415,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.002 138.684) (xy 143.256 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f0b49de-ade2-4491-b8dd-14bccb9b3898")
-	)
-	(wire
-		(pts
-			(xy 149.098 71.628) (xy 165.354 71.628)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71a1defa-a478-4784-9b5a-b6908ec5989c")
-	)
-	(wire
-		(pts
-			(xy 94.996 172.212) (xy 105.918 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71e60584-b128-4766-baf2-9bb999da90c8")
-	)
-	(wire
-		(pts
-			(xy 100.838 124.968) (xy 100.584 124.714)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77e256de-ccb8-4ee8-b3f0-710cf7c6ab93")
-	)
-	(wire
-		(pts
-			(xy 121.158 172.212) (xy 124.46 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c8defe8-59b7-4315-984a-a97c92a386ea")
-	)
-	(wire
-		(pts
-			(xy 61.722 107.696) (xy 156.464 107.696)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e9430e3-c898-4e7d-87da-04c522ea7684")
-	)
-	(wire
-		(pts
-			(xy 143.256 156.972) (xy 143.256 168.656)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "838da67e-f09b-4730-a966-98c650775c4f")
-	)
-	(wire
-		(pts
-			(xy 120.396 130.048) (xy 155.194 130.048)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f3b3d6c-8f89-45fc-bb86-2be889653515")
-	)
-	(wire
-		(pts
-			(xy 124.46 168.656) (xy 128.524 168.656)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92ccadc8-a10b-45f8-99ad-ce54dbf32284")
-	)
-	(wire
-		(pts
-			(xy 72.39 162.052) (xy 72.136 162.306)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95928d40-2948-4332-881e-9a79dda28757")
-	)
-	(wire
-		(pts
-			(xy 157.734 69.088) (xy 157.734 112.776)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95dd4c47-c88d-4d8e-8fb2-f4362c805772")
-	)
-	(wire
-		(pts
 			(xy 115.824 90.932) (xy 127.254 90.932)
 		)
 		(stroke
@@ -2310,16 +1422,6 @@
 			(type default)
 		)
 		(uuid "9a248f40-1360-4e71-bde6-ab393f628d8c")
-	)
-	(wire
-		(pts
-			(xy 148.082 147.574) (xy 148.082 177.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c363ab5-4a1a-4466-9070-92f804f8f0f6")
 	)
 	(wire
 		(pts
@@ -2333,16 +1435,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.158 177.292) (xy 148.082 177.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9db8303f-e167-427b-95f0-a3f53b99264a")
-	)
-	(wire
-		(pts
 			(xy 102.87 76.708) (xy 128.778 76.708)
 		)
 		(stroke
@@ -2350,56 +1442,6 @@
 			(type default)
 		)
 		(uuid "a0c6d61c-2dad-46b9-a0c6-377ccbbc4315")
-	)
-	(wire
-		(pts
-			(xy 70.358 109.728) (xy 160.782 109.728)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a52dfadb-4b2d-40cc-a862-3c65f42394ce")
-	)
-	(wire
-		(pts
-			(xy 94.488 142.494) (xy 105.41 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a619c72f-cc9d-429e-a859-3a6a15e6c40e")
-	)
-	(wire
-		(pts
-			(xy 105.664 162.052) (xy 72.39 162.052)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b188a943-ba2a-4d3c-8a15-b9d0ae0c6611")
-	)
-	(wire
-		(pts
-			(xy 80.264 117.348) (xy 80.264 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b38f3dc5-7ea1-4e8e-be51-b8c4a93617ff")
-	)
-	(wire
-		(pts
-			(xy 72.136 130.048) (xy 72.136 162.306)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b46ad780-310c-4ee1-a756-26dba08a9bcb")
 	)
 	(wire
 		(pts
@@ -2420,36 +1462,6 @@
 			(type default)
 		)
 		(uuid "b7e0ef16-7dea-448e-a95f-848825a73652")
-	)
-	(wire
-		(pts
-			(xy 61.722 107.696) (xy 61.722 177.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "badafad0-3236-47f2-a3c4-356c0b5daa79")
-	)
-	(wire
-		(pts
-			(xy 94.996 154.178) (xy 101.6 154.178)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd5fd87c-cbe1-4973-a22c-d841e1723a52")
-	)
-	(wire
-		(pts
-			(xy 67.056 156.718) (xy 67.31 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bee05eaa-1cad-4add-891b-d888eb380e28")
 	)
 	(wire
 		(pts
@@ -2483,76 +1495,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.156 124.968) (xy 100.838 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c529c1e3-f5a8-4529-b1f9-5cdce3612f9c")
-	)
-	(wire
-		(pts
-			(xy 100.584 120.65) (xy 100.584 124.714)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5e2f53a-d261-4335-a052-0dad871678c8")
-	)
-	(wire
-		(pts
-			(xy 149.098 69.088) (xy 157.734 69.088)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6ee6075-9aa0-4141-a6e9-8b10c11fe622")
-	)
-	(wire
-		(pts
-			(xy 124.46 172.212) (xy 155.702 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7fb06dc-d3c9-4891-af11-9f9dc04c7b26")
-	)
-	(wire
-		(pts
-			(xy 80.264 154.178) (xy 87.376 154.178)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf3a11f0-a9c1-4740-9dc4-6c0a7067821d")
-	)
-	(wire
-		(pts
-			(xy 148.082 177.292) (xy 148.082 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d07e5e8a-762d-4419-aa04-24de79df5463")
-	)
-	(wire
-		(pts
-			(xy 93.98 120.65) (xy 100.584 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbf82f42-790b-4c52-a764-b27a67a2a0d5")
-	)
-	(wire
-		(pts
 			(xy 105.41 83.312) (xy 105.41 86.868)
 		)
 		(stroke
@@ -2563,16 +1505,6 @@
 	)
 	(wire
 		(pts
-			(xy 136.144 168.656) (xy 143.256 168.656)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8ca2fd-3f54-4f78-92f6-b33b4d542d9c")
-	)
-	(wire
-		(pts
 			(xy 113.03 83.312) (xy 115.824 83.312)
 		)
 		(stroke
@@ -2580,46 +1512,6 @@
 			(type default)
 		)
 		(uuid "dccaa213-e67f-4843-a1f1-1f553560e785")
-	)
-	(wire
-		(pts
-			(xy 80.264 154.178) (xy 80.264 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcebb98d-1d04-4241-8530-3c13389d172c")
-	)
-	(wire
-		(pts
-			(xy 160.782 76.708) (xy 160.782 109.728)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0765256-e0fa-4b4a-8b1e-927808e5b3fd")
-	)
-	(wire
-		(pts
-			(xy 80.264 120.65) (xy 86.36 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4d59dd3-78e2-434f-bfae-69c01fef0169")
-	)
-	(wire
-		(pts
-			(xy 124.46 168.656) (xy 124.46 172.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8ebfddc-83f0-4cab-82e8-98fc68b78f03")
 	)
 	(wire
 		(pts
@@ -2643,26 +1535,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 142.494) (xy 80.264 154.178)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb03142c-95d5-41d6-a928-feab578c3bf0")
-	)
-	(wire
-		(pts
-			(xy 136.144 156.972) (xy 143.256 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb3700b4-d9dc-44e3-93b3-0170fe84a6f2")
-	)
-	(wire
-		(pts
 			(xy 95.25 86.868) (xy 95.25 90.678)
 		)
 		(stroke
@@ -2670,56 +1542,6 @@
 			(type default)
 		)
 		(uuid "ee873c0c-d4b4-41bf-8c9a-74088370123e")
-	)
-	(wire
-		(pts
-			(xy 120.65 147.574) (xy 148.082 147.574)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f13ea872-e0d7-4d19-9cca-6c844a7f6d6f")
-	)
-	(wire
-		(pts
-			(xy 149.098 86.868) (xy 156.464 86.868)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f93f4e82-3e90-409c-a8b6-7a8a3a5180a8")
-	)
-	(wire
-		(pts
-			(xy 66.548 112.776) (xy 157.734 112.776)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa44d4de-6bef-4900-ad21-4c14f16336b5")
-	)
-	(wire
-		(pts
-			(xy 70.358 109.728) (xy 70.358 124.968)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb2fbe38-2e5e-42f3-9d0a-db0917f0e61d")
-	)
-	(wire
-		(pts
-			(xy 135.382 138.684) (xy 143.002 138.684)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbc02232-cb9b-4b71-81d4-c30cc3861c1e")
 	)
 	(wire
 		(pts
@@ -2731,56 +1553,6 @@
 		)
 		(uuid "fc5ba422-07f9-4087-b4eb-c0de763a977d")
 	)
-	(wire
-		(pts
-			(xy 101.6 154.178) (xy 101.6 156.972)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec42b84-1265-4a50-b623-5d515ac19ee4")
-	)
-	(wire
-		(pts
-			(xy 123.952 138.684) (xy 123.952 142.494)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff00c93e-8f0b-4d6f-8347-553d681dc00d")
-	)
-	(wire
-		(pts
-			(xy 63.754 114.808) (xy 165.354 114.808)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff694c9a-e505-450d-a994-5eac81bc3c73")
-	)
-	(label "5V"
-		(at 80.264 117.348 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "077f8504-7a28-477a-b991-4770c35016c5")
-	)
-	(label "5V"
-		(at 143.256 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe4a2d5d-0977-42b1-8805-fde8a065b82b")
-	)
 	(hierarchical_label "RI"
 		(shape input)
 		(at 149.098 81.788 0)
@@ -2791,17 +1563,6 @@
 			(justify left)
 		)
 		(uuid "3a611d0e-ed80-4fd9-987a-0afa8613b542")
-	)
-	(hierarchical_label "3V3"
-		(shape input)
-		(at 138.938 64.008 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4ddb42ba-88b3-4efb-aafa-6fdc14b75a66")
 	)
 	(hierarchical_label "RTS"
 		(shape input)
@@ -2816,7 +1577,7 @@
 	)
 	(hierarchical_label "CTS"
 		(shape input)
-		(at 155.194 130.048 0)
+		(at 149.098 76.708 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2849,7 +1610,7 @@
 	)
 	(hierarchical_label "TXD"
 		(shape input)
-		(at 155.702 142.494 0)
+		(at 149.098 69.088 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2871,7 +1632,7 @@
 	)
 	(hierarchical_label "RXD"
 		(shape input)
-		(at 157.48 162.052 0)
+		(at 149.098 71.628 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2882,7 +1643,7 @@
 	)
 	(hierarchical_label "DTR"
 		(shape input)
-		(at 155.702 172.212 0)
+		(at 149.098 86.868 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2890,83 +1651,6 @@
 			(justify left)
 		)
 		(uuid "feb5b829-d136-44d2-8288-49426594b9e2")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 132.334 168.656 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0544a894-687f-4faa-8734-a8be46e02718")
-		(property "Reference" "R12"
-			(at 132.334 163.068 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 132.334 165.608 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 132.334 170.434 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.334 168.656 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 132.334 168.656 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 132.334 168.656 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3fbd4c8e-bdf3-4227-8679-a96c37d11741")
-		)
-		(pin "1"
-			(uuid "3aaf8eae-e096-45e2-abaa-b6f1d50cb578")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3029,160 +1713,6 @@
 			(project "atmega328-dev-board-usb"
 				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 91.186 154.178 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0f59fd6c-088a-48ae-a19b-858361908005")
-		(property "Reference" "R7"
-			(at 91.186 148.59 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 91.186 151.13 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 91.186 155.956 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 91.186 154.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 91.186 154.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 91.186 154.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "6ef31308-73b6-406a-a642-8fd9adb00eba")
-		)
-		(pin "1"
-			(uuid "dc8eaf45-4fb2-4295-ac3a-6b7baa2137d0")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:PC817")
-		(at 113.284 159.512 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "120afb8f-25ce-43f2-bef8-e5183cfd8d52")
-		(property "Reference" "U6"
-			(at 113.284 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PC817"
-			(at 113.284 152.654 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-			(at 118.364 164.592 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-			(at 113.284 159.512 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-			(at 113.284 159.512 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8711f293-b6c1-4475-bf1e-d969dd74f8d3")
-		)
-		(pin "2"
-			(uuid "a6f219bb-818f-4854-8eaf-5ce114f91811")
-		)
-		(pin "4"
-			(uuid "1028e551-57ad-4425-af98-9de19d8825c7")
-		)
-		(pin "3"
-			(uuid "1a8c6c93-1741-4a60-bd06-5b6312b02362")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -3422,534 +1952,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 131.572 138.684 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3dca28b2-ba8d-4405-85e8-9d941f6394be")
-		(property "Reference" "R10"
-			(at 131.572 133.096 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 131.572 135.636 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 131.572 140.462 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 131.572 138.684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 131.572 138.684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 131.572 138.684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1d95eae0-f695-417e-be98-3f4ee392c8fc")
-		)
-		(pin "1"
-			(uuid "f3dc85b3-b90d-4003-ad4a-0a2eb76e6ca0")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 90.17 120.65 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fe640ec-31e6-4a0a-921d-187695330aa8")
-		(property "Reference" "R5"
-			(at 90.17 115.062 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 90.17 117.602 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 90.17 122.428 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 90.17 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 90.17 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 90.17 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "5a082dac-de0c-4f40-898f-4ea473e069b9")
-		)
-		(pin "1"
-			(uuid "efb6385c-bdc2-4fa3-a221-ebe2fcc3ce61")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 131.318 124.968 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ad332ba-d67a-4099-a793-6179d4086427")
-		(property "Reference" "R9"
-			(at 131.318 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "510"
-			(at 131.318 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 131.318 126.746 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 131.318 124.968 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 131.318 124.968 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 131.318 124.968 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "abc89340-21fe-4265-9323-52b800be64d5")
-		)
-		(pin "1"
-			(uuid "1751d820-ff25-46f4-9865-c5d6080ac058")
-		)
-		(instances
-			(project ""
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:PC817")
-		(at 113.538 174.752 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "510990ee-38d0-41cf-9bf0-e84fe0a6a7e4")
-		(property "Reference" "U7"
-			(at 113.538 165.354 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PC817"
-			(at 113.538 167.894 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-			(at 108.458 179.832 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-			(at 113.538 174.752 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-			(at 113.538 174.752 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1d933a86-2b95-4ae1-bbc0-8fa3b28243ba")
-		)
-		(pin "2"
-			(uuid "3d552a5e-ec55-4f8e-9722-5a24758b06e6")
-		)
-		(pin "4"
-			(uuid "469a5aa9-710f-49f5-b21f-32f9e391228d")
-		)
-		(pin "3"
-			(uuid "da065e97-81ea-4f93-a369-2ab8e277b02d")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:PC817")
-		(at 113.03 145.034 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d0663c9-263f-4ac7-b9bb-b3ce4eba1998")
-		(property "Reference" "U5"
-			(at 113.03 135.636 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PC817"
-			(at 113.03 138.176 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-			(at 107.95 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-			(at 113.03 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-			(at 113.03 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3840e648-55fc-4822-aada-883c1cc37ca0")
-		)
-		(pin "2"
-			(uuid "9763dfd8-78f6-4067-a37b-a09e42917980")
-		)
-		(pin "4"
-			(uuid "2018d61d-2dd1-4ab4-9f02-e8be17c61449")
-		)
-		(pin "3"
-			(uuid "d3b8ba19-16fe-4b56-9d77-25542d05441b")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 148.082 185.42 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6c73b172-6c29-4246-9a13-7cb361fd3662")
-		(property "Reference" "#PWR013"
-			(at 148.082 191.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 148.082 189.738 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.082 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.082 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.082 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "401875da-3d91-4c4e-8ff3-5f4beec694fe")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 132.334 156.972 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75574be1-c3f2-4159-b446-c46e0c32e386")
-		(property "Reference" "R11"
-			(at 132.334 151.384 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "510"
-			(at 132.334 153.924 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 132.334 158.75 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.334 156.972 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 132.334 156.972 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 132.334 156.972 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "47289da7-31e3-4353-b79c-9b467dbb4801")
-		)
-		(pin "1"
-			(uuid "3bd47c90-7497-47dd-8f46-8673a9e8553a")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 102.87 95.758 0)
 		(unit 1)
@@ -4010,83 +2012,6 @@
 			(project "atmega328-dev-board-usb"
 				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 90.678 142.494 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ca4e5c0-a0c7-44a2-9817-2e31cca027b1")
-		(property "Reference" "R6"
-			(at 90.678 136.906 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "510"
-			(at 90.678 139.446 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 90.678 144.272 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 90.678 142.494 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 90.678 142.494 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 90.678 142.494 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "93d602a9-ef87-4ffb-ad1d-e835b276af2a")
-		)
-		(pin "1"
-			(uuid "f7a4e7ce-b609-409e-aebd-d944dd081705")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4428,149 +2353,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 91.186 172.212 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8b9d204-d2bd-404b-9f15-3698fcc66c66")
-		(property "Reference" "R8"
-			(at 91.186 166.624 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "510"
-			(at 91.186 169.164 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 91.186 173.99 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 91.186 172.212 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 91.186 172.212 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purpose" ""
-			(at 91.186 172.212 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "5df3808f-efef-499d-af84-7aef5649567b")
-		)
-		(pin "1"
-			(uuid "90e5712e-2f3f-4b90-8bbd-f57bb4e0309c")
-		)
-		(instances
-			(project "atmega328-dev-board-usb"
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 72.136 184.912 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bdc434f8-4408-44cc-bdbc-327e4ad69687")
-		(property "Reference" "#PWR012"
-			(at 72.136 191.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 72.136 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.136 184.912 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.136 184.912 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.136 184.912 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "59cfd29c-2531-4fc2-a28d-c254b364149c")
-		)
-		(instances
-			(project ""
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 95.25 92.71 0)
 		(unit 1)
@@ -4631,83 +2413,6 @@
 			(project ""
 				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:PC817")
-		(at 112.776 127.508 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e8285032-8105-4947-960d-a679035a8be7")
-		(property "Reference" "U4"
-			(at 112.776 136.906 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PC817"
-			(at 112.776 134.366 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-			(at 117.856 132.588 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-			(at 112.776 127.508 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-			(at 112.776 127.508 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "932430c3-d740-4de5-b327-3a66308f9e7d")
-		)
-		(pin "2"
-			(uuid "90aad5f0-fb37-42a4-a5b6-f07187868067")
-		)
-		(pin "4"
-			(uuid "c66126be-5490-4790-8d26-b62c79a46aa2")
-		)
-		(pin "3"
-			(uuid "9db4a506-5de7-487f-865e-03ea38b8781d")
-		)
-		(instances
-			(project ""
-				(path "/a8efb6da-e909-4669-bb75-1a31fb8dd9dd/9e35b097-edcb-4911-91e9-c2c37f50ceaa"
-					(reference "U4")
 					(unit 1)
 				)
 			)

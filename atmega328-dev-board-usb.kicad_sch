@@ -924,16 +924,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 49.784) (xy 105.41 49.784)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa8bf44e-f319-4749-b9be-1aa1a7b6889c")
-	)
-	(wire
-		(pts
 			(xy 43.307 35.814) (xy 60.706 35.814)
 		)
 		(stroke
@@ -1101,16 +1091,6 @@
 			(justify right bottom)
 		)
 		(uuid "48fa6f9b-6194-4503-b61d-36718e8ddef6")
-	)
-	(label "3V3"
-		(at 102.87 49.784 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9ea0694e-c05c-43ae-821c-c0c148c47929")
 	)
 	(label "GND"
 		(at 53.34 104.394 0)
@@ -1562,16 +1542,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "3V3" input
-			(at 105.41 49.784 180)
-			(uuid "e7af56fa-f413-4c0c-a6c3-1ffb045c3aac")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "5V" input
